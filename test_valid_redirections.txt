@@ -1,0 +1,2 @@
+echo first > redir1.txt
+cat < redir1.txt

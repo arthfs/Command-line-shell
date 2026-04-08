@@ -1,0 +1,2 @@
+pwd | grep me
+./redirections 0 < input.txt 1 > output.txt 2 > log.txt 4 > p.txt

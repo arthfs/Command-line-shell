@@ -1,0 +1,3 @@
+man cd 
+ak 
+sl -l

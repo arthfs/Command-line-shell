@@ -1,0 +1,3 @@
+cat cat.txt | grep good
+whoami 
+which python3
